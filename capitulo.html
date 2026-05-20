@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Capítulos - Cristóbal Colón</title>
+    
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+
+            font-family: Georgia, serif;
+
+            min-height:100vh;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            background:
+            linear-gradient(
+                135deg,
+                #f8edd8,
+                #e6c79c,
+                #c89b63
+            );
+
+            padding:40px;
+        }
+
+        .contenedor{
+
+            width:100%;
+            max-width:1100px;
+
+            animation: aparecer 1.5s ease;
+        }
+
+        .titulo{
+
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .titulo h1{
+
+            font-size:5rem;
+
+            color:#5a3417;
+
+            margin-bottom:20px;
+
+            text-shadow:
+            3px 3px 8px rgba(0,0,0,0.2);
+        }
+
+        .titulo p{
+
+            font-size:1.3rem;
+
+            color:#4a2d15;
+
+            line-height:1.8;
+
+            max-width:800px;
+
+            margin:auto;
+        }
+
+        .tabla-box{
+
+            background:
+            rgba(255,255,255,0.35);
+
+            backdrop-filter: blur(10px);
+
+            border-radius:30px;
+
+            overflow:hidden;
+
+            box-shadow:
+            0 15px 35px rgba(0,0,0,0.25);
+        }
+
+        table{
+
+            width:100%;
+
+            border-collapse:collapse;
+        }
+
+        thead{
+
+            background:
+            linear-gradient(
+                to right,
+                #6b4423,
+                #8b5e34
+            );
+
+            color:white;
+        }
+
+        th{
+
+            padding:28px;
+
+            font-size:1.4rem;
+
+            letter-spacing:1px;
+        }
+
+        td{
+
+            padding:30px;
+
+            text-align:center;
+
+            font-size:1.15rem;
+
+            color:#4b2d16;
+
+            transition:0.4s;
+        }
+
+        tbody tr{
+
+            transition:0.4s;
+        }
+
+        tbody tr:hover{
+
+            background:
+            rgba(255,255,255,0.35);
+
+            transform:scale(1.01);
+        }
+
+        .numero{
+
+            display:inline-block;
+
+            width:45px;
+            height:45px;
+
+            line-height:45px;
+
+            border-radius:50%;
+
+            background:#8b5e34;
+
+            color:white;
+
+            font-weight:bold;
+
+            margin-right:10px;
+        }
+
+        a{
+
+            text-decoration:none;
+
+            background:
+            linear-gradient(
+                to right,
+                #8b5e34,
+                #c89b63
+            );
+
+            color:white;
+
+            padding:14px 28px;
+
+            border-radius:14px;
+
+            font-weight:bold;
+
+            transition:0.4s;
+
+            display:inline-block;
+        }
+
+        a:hover{
+
+            transform:
+            translateY(-5px)
+            scale(1.05);
+
+            box-shadow:
+            0 10px 20px rgba(0,0,0,0.25);
+        }
+
+        @keyframes aparecer{
+
+            from{
+                opacity:0;
+                transform:translateY(50px);
+            }
+
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        @media(max-width:768px){
+
+            .titulo h1{
+                font-size:3rem;
+            }
+
+            .titulo p{
+                font-size:1rem;
+            }
+
+            th,td{
+                padding:15px;
+                font-size:0.95rem;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <section class="contenedor">
+
+        <div class="titulo">
+
+            <h1>Capítulos</h1>
+
+            <p>
+                Descubre las aventuras y expediciones de Cristóbal Colón
+                a través de estos capítulos históricos llenos de descubrimientos.
+            </p>
+
+        </div>
+
+        <div class="tabla-box">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Capítulo</th>
+                        <th>Descripción</th>
+                        <th>Entrar</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            <span class="numero">I</span>
+                            Capítulo 1
+                        </td>
+
+                        <td>
+                            Los primeros años de Cristóbal Colón.
+                        </td>
+
+                        <td>
+                            <a href="capitulo1.html">
+                                Abrir
+                            </a>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>
+                            <span class="numero">II</span>
+                            Capítulo 2
+                        </td>
+
+                        <td>
+                            El gran viaje hacia América.
+                        </td>
+
+                        <td>
+                            <a href="capitulo2.html">
+                                Abrir
+                            </a>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>
+                            <span class="numero">III</span>
+                            Capítulo 3
+                        </td>
+
+                        <td>
+                            El legado histórico de sus expediciones.
+                        </td>
+
+                        <td>
+                            <a href="capitulo3.html"> 
+                                Abrir
+                            </a> 
+                        </td>
+                          
+                          
+                            
+                          
+                          
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+ <td><a href="index.html">Volver</a></td>
+</body>
+</html>
